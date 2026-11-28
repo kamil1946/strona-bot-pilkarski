@@ -264,15 +264,27 @@
                 </div>
             </div>
 
-            <!-- WIDOK 2: TERMINARZ I WYNIKI -->
+            <!-- WIDOK 2: TERMINARZ I ARCHIWALNE WYNIKI -->
             <div id="schedule-view-wrapper" class="hidden space-y-6">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <h2 class="text-xl font-black uppercase tracking-wider flex items-center gap-2">
-                        <span class="w-2 h-6 bg-emerald-500 rounded-full"></span> Terminarz i Wyniki Meczów
+                        <span class="w-2 h-6 bg-emerald-500 rounded-full"></span> <span id="schedule-main-heading">Nadchodzące Mecze</span>
                     </h2>
-                    <button onclick="handleNavigationCategory('ALL')" class="text-xs font-bold text-purple-500 hover:underline self-start sm:self-auto">
-                        ← Wróć do wiadomości
-                    </button>
+                    <div class="flex items-center gap-3 self-start sm:self-auto flex-wrap">
+                        <!-- PRZEŁĄCZNIK: NADCHODZĄCE VS ARCHIWALNE WYNIKI -->
+                        <div class="flex items-center bg-gray-200/80 dark:bg-gray-900 p-1 rounded-xl border border-gray-300/60 dark:border-border text-xs font-bold">
+                            <button onclick="setScheduleMode('UPCOMING')" id="sched-mode-UPCOMING" class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white shadow-sm transition">
+                                Nadchodzące / Live
+                            </button>
+                            <button onclick="setScheduleMode('ARCHIVE')" id="sched-mode-ARCHIVE" class="px-3 py-1.5 rounded-lg text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition">
+                                Archiwalne wyniki
+                            </button>
+                        </div>
+
+                        <button onclick="handleNavigationCategory('ALL')" class="text-xs font-bold text-purple-500 hover:underline">
+                            ← Wróć do wiadomości
+                        </button>
+                    </div>
                 </div>
 
                 <!-- PASEK ZAKŁADEK LIG W TERMINARZU -->
@@ -892,6 +904,19 @@
         // ================= MECZE LIVE + TERMINARZ =================
         let allMatchesCache = [];
         let activeScheduleLeague = 'ALL';
+        let activeScheduleMode = 'UPCOMING'; // 'UPCOMING' lub 'ARCHIVE'
+
+        function isFinishedOrPastMatch(match) {
+            const status = match?.status;
+            if (status === 'FINISHED' || status === 'CANCELLED' || status === 'AWARDED') return true;
+            if (status !== 'IN_PLAY' && status !== 'PAUSED' && match?.utcDate) {
+                const startMs = new Date(match.utcDate).getTime();
+                if (!isNaN(startMs) && (Date.now() - startMs) > 3 * 60 * 60 * 1000) {
+                    return true;
+                }
+            }
+            return false;
+        }
 
         async function fetchLiveMatches() {
             const container = document.getElementById('matches-container');
@@ -901,15 +926,18 @@
                 const matches = await response.json();
                 allMatchesCache = Array.isArray(matches) ? matches : [];
 
-                if (allMatchesCache.length === 0) {
-                    container.innerHTML = `<span class="pl-3 text-gray-400">Brak zaplanowanych hitów w najbliższych dniach.</span>`;
+                // Na górnym pasku pokazujemy WYŁĄCZNIE mecze LIVE i nadchodzące (bez zakończonych)
+                const upcomingOrLive = allMatchesCache.filter(m => !isFinishedOrPastMatch(m));
+
+                if (upcomingOrLive.length === 0) {
+                    container.innerHTML = `<span class="pl-3 text-gray-400">Brak nadchodzących hitów w najbliższych godzinach.</span>`;
                     renderScheduleView();
                     return;
                 }
 
                 const leagueNames = { 'PL': 'Premier League', 'PD': 'La Liga', 'BL1': 'Bundesliga', 'SA': 'Serie A', 'FL1': 'Ligue 1', 'CL': 'Liga Mistrzów' };
 
-                container.innerHTML = allMatchesCache.slice(0, 10).map(match => {
+                container.innerHTML = upcomingOrLive.slice(0, 10).map(match => {
                     const home = match.homeTeam.shortName || match.homeTeam.name;
                     const away = match.awayTeam.shortName || match.awayTeam.name;
                     const leagueLabel = leagueNames[match.competition.code] || match.competition.code;
@@ -922,9 +950,6 @@
 
                     if (status === 'IN_PLAY' || status === 'PAUSED') {
                         statusBadge = `<span class="px-1.5 py-0.5 rounded bg-red-600 text-white text-[9px] font-black animate-pulse">LIVE</span>`;
-                        scoreDisplay = `<span class="text-purple-500 font-black px-1">${homeScore ?? 0} : ${awayScore ?? 0}</span>`;
-                    } else if (status === 'FINISHED') {
-                        statusBadge = `<span class="px-1.5 py-0.5 rounded bg-gray-700 text-gray-300 text-[9px] font-black">KONIEC</span>`;
                         scoreDisplay = `<span class="text-purple-500 font-black px-1">${homeScore ?? 0} : ${awayScore ?? 0}</span>`;
                     } else {
                         const matchDate = new Date(match.utcDate);
@@ -951,7 +976,26 @@
 
         function openScheduleView(leagueCode = 'ALL') {
             switchMainView('SCHEDULE');
+            setScheduleMode('UPCOMING');
             filterScheduleLeague(leagueCode);
+        }
+
+        function setScheduleMode(mode) {
+            activeScheduleMode = mode;
+            const upBtn = document.getElementById('sched-mode-UPCOMING');
+            const archBtn = document.getElementById('sched-mode-ARCHIVE');
+            const heading = document.getElementById('schedule-main-heading');
+
+            if (mode === 'ARCHIVE') {
+                archBtn.className = "px-3 py-1.5 rounded-lg bg-purple-600 text-white shadow-sm transition";
+                upBtn.className = "px-3 py-1.5 rounded-lg text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition";
+                if (heading) heading.innerText = "Archiwalne Wyniki Meczów";
+            } else {
+                upBtn.className = "px-3 py-1.5 rounded-lg bg-emerald-600 text-white shadow-sm transition";
+                archBtn.className = "px-3 py-1.5 rounded-lg text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition";
+                if (heading) heading.innerText = "Nadchodzące Mecze";
+            }
+            renderScheduleView();
         }
 
         function filterScheduleLeague(leagueCode) {
@@ -972,15 +1016,26 @@
             const container = document.getElementById('schedule-matches-list');
             if (!container) return;
 
-            const filtered = allMatchesCache.filter(m => {
-                if (activeScheduleLeague === 'ALL') return true;
-                return m.competition?.code === activeScheduleLeague;
+            let filtered = allMatchesCache.filter(m => {
+                const isPast = isFinishedOrPastMatch(m);
+                const matchesMode = activeScheduleMode === 'ARCHIVE' ? isPast : !isPast;
+                const matchesLeague = activeScheduleLeague === 'ALL' || m.competition?.code === activeScheduleLeague;
+                return matchesMode && matchesLeague;
             });
 
+            if (activeScheduleMode === 'ARCHIVE') {
+                filtered.sort((a, b) => new Date(b.utcDate) - new Date(a.utcDate));
+            } else {
+                filtered.sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
+            }
+
             if (filtered.length === 0) {
+                const emptyText = activeScheduleMode === 'ARCHIVE'
+                    ? 'Brak archiwalnych wyników dla wybranych rozgrywek.'
+                    : 'Brak zaplanowanych meczów w najbliższych dniach dla wybranych rozgrywek.';
                 container.innerHTML = `
                     <div class="bg-white dark:bg-card border border-gray-200 dark:border-border rounded-2xl p-8 text-center text-gray-400 text-sm">
-                        Brak zaplanowanych meczów w tym okresie dla wybranych rozgrywek.
+                        ${emptyText}
                     </div>
                 `;
                 return;
@@ -1026,7 +1081,7 @@
                                         <span class="font-black text-base text-purple-600 dark:text-purple-400">${m.score?.fullTime?.home ?? 0} : ${m.score?.fullTime?.away ?? 0}</span>
                                     </div>
                                 `;
-                            } else if (status === 'FINISHED') {
+                            } else if (isFinishedOrPastMatch(m)) {
                                 centerBox = `
                                     <div class="flex flex-col items-center">
                                         <span class="text-[9px] font-bold text-gray-400 uppercase mb-0.5">KONIEC</span>
