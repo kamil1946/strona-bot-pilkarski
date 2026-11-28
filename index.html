@@ -1228,7 +1228,7 @@
 
         function setFeedFilter(filter) {
             feedFilter = filter;
-            showAllNewsLimit = false;
+            showAllNewsLimit = (filter === 'all');
             ['latest', 'today', 'yesterday', 'all'].forEach(f => {
                 const btn = document.getElementById(`filter-btn-${f}`);
                 if (f === filter) {
@@ -1251,20 +1251,33 @@
             return articleCat === selectedCat;
         }
 
+        function parseArticleDateParts(timeStr) {
+            const s = (timeStr || '').trim();
+            const dmy = s.match(/(\d{1,2})[./-](\d{1,2})(?:[./-](\d{2,4}))?/);
+            if (dmy) {
+                return { day: parseInt(dmy[1], 10), month: parseInt(dmy[2], 10) };
+            }
+            const ymd = s.match(/(\d{4})-(\d{1,2})-(\d{1,2})/);
+            if (ymd) {
+                return { day: parseInt(ymd[3], 10), month: parseInt(ymd[2], 10) };
+            }
+            return null;
+        }
+
         function checkFeedTimeFilter(articleTimeStr) {
             if (feedFilter === 'all' || feedFilter === 'latest') return true;
             const lower = (articleTimeStr || '').toLowerCase();
 
             const now = new Date();
-            const pad = (n) => String(n).padStart(2, '0');
-            const todayTag = `${pad(now.getDate())}.${pad(now.getMonth() + 1)}`;
-
             const yesterday = new Date(now);
             yesterday.setDate(now.getDate() - 1);
-            const yesterdayTag = `${pad(yesterday.getDate())}.${pad(yesterday.getMonth() + 1)}`;
 
-            const isToday = lower.includes(todayTag) || lower.includes('dzisiaj') || lower.includes('teraz') || lower.includes('min') || lower.includes('godz') || lower.includes('sek');
-            const isYesterday = lower.includes(yesterdayTag) || lower.includes('wczoraj');
+            const parsed = parseArticleDateParts(articleTimeStr);
+            const isTodayByDate = parsed && parsed.day === now.getDate() && parsed.month === (now.getMonth() + 1);
+            const isYesterdayByDate = parsed && parsed.day === yesterday.getDate() && parsed.month === (yesterday.getMonth() + 1);
+
+            const isToday = isTodayByDate || lower.includes('dzisiaj') || lower.includes('dziś') || lower.includes('teraz') || lower.includes('min') || lower.includes('godz') || lower.includes('sek');
+            const isYesterday = isYesterdayByDate || lower.includes('wczoraj');
 
             if (feedFilter === 'today') return isToday;
             if (feedFilter === 'yesterday') return isYesterday;
