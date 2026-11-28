@@ -5,10 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PITCH ZONE - Wiadomości Piłkarskie</title>
     <link rel="icon" type="image/png" href="/favicon.png">
-<link rel="apple-touch-icon" href="/favicon.png">
-<link rel="icon" type="image/png" href="/logo-bramkarz.png">
-<link rel="shortcut icon" type="image/png" href="/logo-bramkarz.png">
-<link rel="apple-touch-icon" href="/logo-bramkarz.png">
+    <link rel="shortcut icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -172,6 +170,11 @@
                             </button>
                         </div>
                     </div>
+
+                    <!-- PRZYCISK: POLACY ZA GRANICĄ -->
+                    <button onclick="handleNavigationCategory('PL_ABROAD')" id="nav-btn-pl-abroad" data-cat="PL_ABROAD" class="cat-btn px-4 py-2 rounded-xl bg-gray-100/80 dark:bg-card/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-border hover:border-purple-500/50 transition flex items-center gap-2 shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-red-600"></span> Polacy za granicą
+                    </button>
                 </div>
 
                 <div class="text-xs text-gray-400 hidden xl:block">
@@ -584,13 +587,19 @@
             const scheduleWrapper = document.getElementById('schedule-view-wrapper');
             const navAll = document.getElementById('nav-btn-all');
             const navSched = document.getElementById('nav-btn-schedule');
+            const navPlAbroad = document.getElementById('nav-btn-pl-abroad');
+
+            const defaultBtnClass = "cat-btn px-4 py-2 rounded-xl bg-gray-100/80 dark:bg-card/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-border hover:border-purple-500/50 transition flex items-center gap-2 shadow-sm";
+            const activeBtnClass = "cat-btn px-4 py-2 rounded-xl bg-purple-600 text-white shadow-sm transition flex items-center gap-2 hover:bg-purple-700";
 
             if (viewName === 'SCHEDULE') {
                 newsWrapper.classList.add('hidden');
                 scheduleWrapper.classList.remove('hidden');
 
                 navSched.className = "px-4 py-2 rounded-xl bg-purple-600 text-white shadow-sm transition flex items-center gap-2 font-bold";
-                navAll.className = "cat-btn px-4 py-2 rounded-xl bg-gray-100/80 dark:bg-card/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-border hover:border-purple-500/50 transition flex items-center gap-2 shadow-sm";
+                navAll.className = defaultBtnClass;
+                if (navPlAbroad) navPlAbroad.className = defaultBtnClass;
+
                 document.getElementById('current-league-label').innerText = 'Ligi krajowe';
                 document.getElementById('dropdown-menu-btn').className = "px-4 py-2 rounded-xl bg-gray-100/80 dark:bg-card/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-border hover:border-purple-500/50 transition flex items-center gap-2 shadow-sm";
                 document.getElementById('current-cup-label').innerText = 'Puchary europejskie';
@@ -600,10 +609,9 @@
                 newsWrapper.classList.remove('hidden');
 
                 navSched.className = "px-4 py-2 rounded-xl bg-gray-100/80 dark:bg-card/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-border hover:border-purple-500/50 transition flex items-center gap-2 shadow-sm";
-                if (activeCategory === 'ALL') {
-                    navAll.className = "cat-btn px-4 py-2 rounded-xl bg-purple-600 text-white shadow-sm transition flex items-center gap-2 hover:bg-purple-700";
-                } else {
-                    navAll.className = "cat-btn px-4 py-2 rounded-xl bg-gray-100/80 dark:bg-card/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-border hover:border-purple-500/50 transition flex items-center gap-2 shadow-sm";
+                navAll.className = activeCategory === 'ALL' ? activeBtnClass : defaultBtnClass;
+                if (navPlAbroad) {
+                    navPlAbroad.className = activeCategory === 'PL_ABROAD' ? activeBtnClass : defaultBtnClass;
                 }
             }
         }
@@ -1417,6 +1425,7 @@
 
             const categoryLabels = {
                 'ALL': 'Najnowsze Wiadomości',
+                'PL_ABROAD': 'Polacy za granicą',
                 'PL': 'Premier League',
                 'LL': 'La Liga',
                 'SA': 'Serie A',
@@ -1428,7 +1437,7 @@
                 'OTHER': 'Inne Ligi'
             };
 
-            if (category === 'ALL') {
+            if (category === 'ALL' || category === 'PL_ABROAD') {
                 document.getElementById('current-league-label').innerText = 'Ligi krajowe';
                 document.getElementById('dropdown-menu-btn').className = "px-4 py-2 rounded-xl bg-gray-100/80 dark:bg-card/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-border hover:border-purple-500/50 transition flex items-center gap-2 shadow-sm";
                 document.getElementById('current-cup-label').innerText = 'Puchary europejskie';
