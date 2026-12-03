@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PITCH ZONE - Wiadomości Piłkarskie</title>
-  <link rel="icon" type="image/png" href="/logo-bramkarz.png">
+    <link rel="icon" type="image/png" href="/logo-bramkarz.png">
     <link rel="shortcut icon" type="image/png" href="/logo-bramkarz.png">
     <link rel="apple-touch-icon" href="/logo-bramkarz.png">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -53,7 +53,7 @@
         <div class="max-w-7xl mx-auto px-4">
             <div class="flex justify-between items-center py-3.5 border-b border-gray-100 dark:border-border/40 gap-2">
                 
-                <!-- PODRASOWANE LOGO PITCH ZONE (Z KURSYWĄ I LIVE) -->
+                <!-- LOGO PITCH ZONE -->
                 <a href="#" onclick="handleNavigationCategory('ALL'); return false;" class="flex items-center gap-3.5 group py-0.5 shrink-0">
                     <img src="logo-bramkarz.png" alt="PITCH ZONE Logo" class="h-10 w-auto object-contain transform transition-all duration-300 group-hover:scale-105 group-hover:-rotate-3 dark:invert filter drop-shadow-[0_2px_8px_rgba(168,85,247,0.25)]">
                     
@@ -88,7 +88,7 @@
                         <i class="fa-solid fa-magnifying-glass absolute left-3 text-gray-400 text-xs"></i>
                     </div>
 
-                    <!-- IKONY SOCIAL MEDIA (X, INSTAGRAM, TIKTOK) -->
+                    <!-- IKONY SOCIAL MEDIA -->
                     <div class="flex items-center gap-1.5">
                         <a href="https://x.com/PitchZ0NE" target="_blank" rel="noopener noreferrer" title="PITCH ZONE na X" aria-label="PITCH ZONE na X" class="rounded-xl bg-gray-100/80 dark:bg-card/80 border border-gray-200 dark:border-border hover:border-purple-500/60 hover:bg-gray-200/80 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 shrink-0 shadow-sm">
                             <i class="fa-brands fa-x-twitter text-sm"></i>
@@ -115,7 +115,6 @@
                         <i class="fa-solid fa-border-all text-xs"></i> Wszystkie
                     </button>
 
-                    <!-- ZAKŁADKA: TERMINARZ -->
                     <button onclick="openScheduleView('ALL')" id="nav-btn-schedule" class="px-4 py-2 rounded-xl bg-gray-100/80 dark:bg-card/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-border hover:border-purple-500/50 transition flex items-center gap-2 shadow-sm">
                         <i class="fa-regular fa-calendar-check text-emerald-500 text-xs"></i> Terminarz
                     </button>
@@ -279,7 +278,6 @@
                         <span class="w-2 h-6 bg-emerald-500 rounded-full"></span> <span id="schedule-main-heading">Nadchodzące Mecze</span>
                     </h2>
                     <div class="flex items-center gap-3 self-start sm:self-auto flex-wrap">
-                        <!-- PRZEŁĄCZNIK: NADCHODZĄCE VS ARCHIWALNE WYNIKI -->
                         <div class="flex items-center bg-gray-200/80 dark:bg-gray-900 p-1 rounded-xl border border-gray-300/60 dark:border-border text-xs font-bold">
                             <button onclick="setScheduleMode('UPCOMING')" id="sched-mode-UPCOMING" class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white shadow-sm transition">
                                 Nadchodzące / Live
@@ -295,7 +293,6 @@
                     </div>
                 </div>
 
-                <!-- PASEK ZAKŁADEK LIG W TERMINARZU -->
                 <div class="flex items-center gap-2 bg-white dark:bg-card border border-gray-200 dark:border-border p-2 rounded-2xl shadow-sm overflow-x-auto no-scrollbar">
                     <button onclick="filterScheduleLeague('ALL')" id="sched-tab-ALL" class="px-4 py-2 rounded-xl bg-purple-600 text-white text-xs font-bold transition shadow-sm shrink-0">
                         Wszystkie ligi
@@ -317,7 +314,6 @@
                     </button>
                 </div>
 
-                <!-- KONTENER Z GRUPOWANYMI MECZAMI -->
                 <div id="schedule-matches-list" class="space-y-6">
                     <div class="bg-white dark:bg-card border border-gray-200 dark:border-border rounded-2xl p-8 text-center text-gray-400 text-sm">
                         Ładowanie terminarza rozgrywek...
@@ -331,7 +327,6 @@
         <aside class="lg:col-span-4 space-y-6">
             
             <div class="bg-white dark:bg-card border border-gray-200 dark:border-border rounded-2xl p-5 shadow-sm">
-                <!-- NAGŁÓWEK LIGI + WYBÓR LIGI (SKRÓTOWY) -->
                 <div class="flex justify-between items-center mb-3 pb-3 border-b border-gray-100 dark:border-border">
                     <h3 class="font-black text-sm uppercase tracking-wider flex items-center gap-2 text-purple-600 dark:text-purple-400" id="current-stat-league-title">
                         <i class="fa-solid fa-trophy"></i> Premier League
@@ -345,7 +340,6 @@
                     </div>
                 </div>
 
-                <!-- ZAKŁADKI STATYSTYK -->
                 <div class="grid grid-cols-4 gap-1 mb-4 bg-gray-100 dark:bg-gray-900 p-1 rounded-xl text-[11px] font-bold text-center">
                     <button onclick="switchStatTab('table')" id="tab-table" class="py-1.5 rounded-lg bg-purple-600 text-white transition shadow-sm">Tabela</button>
                     <button onclick="switchStatTab('scorers')" id="tab-scorers" class="py-1.5 rounded-lg text-gray-500 dark:text-gray-400 hover:text-white transition">Strzelcy</button>
@@ -353,7 +347,6 @@
                     <button onclick="switchStatTab('kanada')" id="tab-kanada" class="py-1.5 rounded-lg text-gray-500 dark:text-gray-400 hover:text-white transition">Kanada</button>
                 </div>
 
-                <!-- KONTENER DANYCH -->
                 <div id="stats-content-container" class="overflow-x-auto text-xs min-h-[280px]">
                     <table class="w-full text-left" id="dynamic-stats-table">
                         <tbody>
@@ -917,7 +910,7 @@
         // ================= MECZE LIVE + TERMINARZ =================
         let allMatchesCache = [];
         let activeScheduleLeague = 'ALL';
-        let activeScheduleMode = 'UPCOMING'; // 'UPCOMING' lub 'ARCHIVE'
+        let activeScheduleMode = 'UPCOMING';
 
         function isFinishedOrPastMatch(match) {
             const status = match?.status;
@@ -939,7 +932,6 @@
                 const matches = await response.json();
                 allMatchesCache = Array.isArray(matches) ? matches : [];
 
-                // Na górnym pasku pokazujemy WYŁĄCZNIE mecze LIVE i nadchodzące (bez zakończonych)
                 const upcomingOrLive = allMatchesCache.filter(m => !isFinishedOrPastMatch(m));
 
                 if (upcomingOrLive.length === 0) {
@@ -1217,7 +1209,6 @@
                 allArticles = await res.json();
                 renderNews();
 
-                // Automatyczne otwarcie artykułu, jeśli użytkownik wszedł z bezpośredniego linku (?news=...)
                 const urlParams = new URLSearchParams(window.location.search);
                 const sharedSlug = urlParams.get('news');
                 if (sharedSlug && Array.isArray(allArticles)) {
@@ -1321,7 +1312,7 @@
             countLabel.innerText = filteredArticles.length;
 
             const hero = filteredArticles.length > 0 ? filteredArticles[0] : null;
-            if (hero && searchQuery === '' && feedFilter !== 'all' && (activeCategory === 'ALL' || hero.originalIndex === 0)) {
+            if (hero && searchQuery === '' && feedFilter === 'latest' && (activeCategory === 'ALL' || hero.originalIndex === 0)) {
                 const heroMedia = getSafeArticleMedia(hero, hero.originalIndex);
                 featuredContainer.classList.remove('hidden');
                 featuredContainer.innerHTML = `
@@ -1354,7 +1345,7 @@
             }
 
             const gridItems = filteredArticles.filter(item => {
-                if (searchQuery === '' && feedFilter !== 'all' && activeCategory === 'ALL' && hero && item.originalIndex === hero.originalIndex) {
+                if (searchQuery === '' && feedFilter === 'latest' && activeCategory === 'ALL' && hero && item.originalIndex === hero.originalIndex) {
                     return false;
                 }
                 return true;
