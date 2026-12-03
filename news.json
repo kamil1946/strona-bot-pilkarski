@@ -1,5 +1,41 @@
 [
   {
+    "category": "BL",
+    "badge": "Bundesliga",
+    "badgeColor": "bg-amber-600",
+    "time": "03.12 • 20:02",
+    "source": "Na podstawie: Bulinews",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lisa_Heiseler.jpg/1280px-Lisa_Heiseler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imgCredit": "Fot. Stefanie Fiebrig (CC BY 4.0)",
+    "title": "Schalke i BVB mają problemy przed rewanżem w derbach Zagłębia Ruhry, niepokonany Bayern podejmie świetnie spisujący się Paderborn: pięć rzeczy, na które warto zwrócić uwagę w 12. kolejce Bundesligi",
+    "summary": "kolejka Bundesligi rozpocznie się od czwartego meczu w piątkowy wieczór na Allianz Arenie, a w niedzielę na wielką scenę powróci Revierderby.",
+    "content": "<p>kolejka Bundesligi rozpocznie się od czwartego meczu w piątkowy wieczór na Allianz Arenie, a w niedzielę na wielką scenę powróci Revierderby.</p><p>Schalke 04 i Borussia Dortmund przystępują do niedzielnych Derbów Zagłębia Ruhry po wysokich porażkach odpowiednio z Paderbornem i Eintrachtem Frankfurt.</p><p>„Królewscy Niebiescy” stracili osiem bramek w meczu z inną drużyną, która niedawno awansowała do Bundesligi, Paderbornem, a Niko Kovač po raz kolejny odpadł z rozgrywek pucharowych na wczesnym etapie po porażce 2:5 z jednym ze swoich byłych klubów.</p><p>Chociaż forma zwykle nie ma znaczenia, jeśli chodzi o derby, podopieczni Mirona Muslicia wciąż czekają na pierwszą bramkę na własnym boisku od czasu powrotu do Bundesligi.</p><p>Tymczasem seria meczów bez porażki, którą rozpoczął w lidze Dortmund, nagle dobiegła końca w 11.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Bulinews. <a href='https://bulinews.com/schalke-and-bvb-flounder-before-return-revierderby-unbeaten-bayern-host-high-flying-paderborn-five-things-look-out-for-bundesliga-matchday-12?bn_feed_preview=1796323920.4edf79ed15dacf6d83fa25ddfc0acc18a23a39bf4be02ab5d2fcb5dd32b24f81' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "SA",
+    "badge": "Serie A",
+    "badgeColor": "bg-sky-600",
+    "time": "03.12 • 20:01",
+    "source": "Na podstawie: Football Italia",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/Piotr_Zielinski_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imgCredit": "Wikimedia Commons (CC)",
+    "title": "Relacja na żywo z 1/8 finału Coppa Italia: Juventus – Sassuolo",
+    "summary": "Dołącz do nas, aby śledzić na bieżąco wszystkie przygotowania i wydarzenia z 1/8 finału Coppa Italia, w której Juventus musi udowodnić swoją wyższość nad...",
+    "content": "<p>Dołącz do nas, aby śledzić na bieżąco wszystkie przygotowania i wydarzenia z 1/8 finału Coppa Italia, w której Juventus musi udowodnić swoją wyższość nad mającym trudności zespołem Sassuolo.</p><p>Zwycięzca dzisiejszego meczu awansuje do ćwierćfinału, który odbędzie się w lutym, i zmierzy się z Romą lub Hellasem Verona.</p><p>Na tym etapie rozgrywek nie przewiduje się dogrywki, więc jeśli po 90 minutach wynik będzie remisowy, nastąpi bezpośrednio seria rzutów karnych.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Football Italia. <a href='https://football-italia.net/coppa-italia-r16-liveblog-juventus-vs-sassuolo/' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "PL",
+    "badge": "Premier League",
+    "badgeColor": "bg-purple-600",
+    "time": "03.12 • 20:00",
+    "source": "Na podstawie: Football Italia",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/1280px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imgCredit": "Fot. Arne Müseler (CC BY-SA 3.0 de)",
+    "title": "Według doniesień Mazraoui wolałby Milan, ale Fenerbahce jest na zaawansowanym etapie rozmów z Manchesterem United",
+    "summary": "MANCHESTER, ANGLIA – 25 MAJA: Noussair Mazraoui z Manchesteru United reaguje po odniesieniu kontuzji, zanim opuścił boisko i został zmieniony, podczas...",
+    "content": "<p>MANCHESTER, ANGLIA – 25 MAJA: Noussair Mazraoui z Manchesteru United reaguje po odniesieniu kontuzji, zanim opuścił boisko i został zmieniony, podczas meczu Premier League między Manchesterem United FC a Aston Villą FC na Old Trafford 25 maja 2025 roku w Manchesterze w Anglii.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Football Italia. <a href='https://football-italia.net/report-mazraoui-milan-fenerbahce-man-utd-talks/' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
     "category": "SA",
     "badge": "Serie A",
     "badgeColor": "bg-sky-600",
