@@ -1,5 +1,17 @@
 [
   {
+    "category": "SA",
+    "badge": "Serie A",
+    "badgeColor": "bg-sky-600",
+    "time": "03.12 • 19:49",
+    "source": "Na podstawie: Football Italia",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/1998_Innsbruck_Austria_Mistrzostwa_%C5%9Awiata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imgCredit": "Fot. Herkukes60 (CC0)",
+    "title": "Mistrzostwa Świata U-17: W poniedziałkowym ćwierćfinale Włochy zmierzą się z Brazylią",
+    "summary": "Mistrzostwa Świata FIFA U-17 2026 organizowane przez Katar Włochy dowiedziały się, że w ćwierćfinale Mistrzostw Świata U-17 zmierzą się z Brazylią.",
+    "content": "<p>Mistrzostwa Świata FIFA U-17 2026 organizowane przez Katar Włochy dowiedziały się, że w ćwierćfinale Mistrzostw Świata U-17 zmierzą się z Brazylią.</p><p>Ten pojedynek zaplanowano na poniedziałek.</p><p>Azzurrini świetnie radzą sobie w turnieju rozgrywanym w Katarze i do tej pory wygrali wszystkie pięć swoich meczów.</p><p>W dzisiejszym meczu 1/8 finału, który był powtórką finału Mistrzostw Europy U-17, pokonali Belgię 2:0 dzięki bramkom Federico Crociego i Giampaolo Bonifaziego.</p><p>Trener reprezentacji Włoch U-18 Daniele Franceschini (za www.figc.it) Brazylia pokonała Maroko z takim samym wynikiem 2:0 dzięki bramkom Rodrigo Jr i Lucci Caramico, choć gole padły dopiero w ostatnich 16 minutach.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Football Italia. <a href='https://football-italia.net/u17-world-cup-italy-face-brazil-quarter-final/' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
     "category": "EKS",
     "badge": "Ekstraklasa",
     "badgeColor": "bg-rose-600",
