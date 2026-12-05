@@ -1,5 +1,17 @@
 [
   {
+    "category": "OTHER",
+    "badge": "Inne Ligi",
+    "badgeColor": "bg-emerald-600",
+    "time": "05.12 • 18:02",
+    "source": "Na podstawie: Weszło",
+    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/94/bb/84/94bb84de-c326-2441-1b7f-6226382f21a4/mza_14631088251293848172.jpg/1200x1200bf-60.jpg",
+    "imgCredit": "Wielkie (is1-ssl.mzstatic.com)",
+    "title": "Pięć minut, które wstrząsnęło Lechią. Wielkie przełamanie na terenie faworyta",
+    "summary": "Ależ wpadka Lechii Gdańsk! Drużyna z Trójmiasta na własnym stadionie kolekcjonowała ligowe zwycięstwa.",
+    "content": "<p>Ależ wpadka Lechii Gdańsk!</p><p>Drużyna z Trójmiasta na własnym stadionie kolekcjonowała ligowe zwycięstwa.</p><p>Była szansa na siódme z rzędu, ale marzenia prysły po porażce 1:3 z przedostatnim zespołem w lidze – Chrobrym Głogów.</p><p>Pięć minut wstrząsnęło kibicami, którzy pojawili się na Polsat Plus Arenie Gdańsk.</p><p>Dokładnie tyle wystarczyło gościom, żeby wyjść ze stanu 0:1 na 3:1.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Weszło. <a href='https://weszlo.com/piec-minut-ktore-wstrzasnelo-lechia-wielkie-przelamanie-na-terenie-faworyta' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
     "category": "PL",
     "badge": "Premier League",
     "badgeColor": "bg-purple-600",
