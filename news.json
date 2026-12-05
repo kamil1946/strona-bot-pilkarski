@@ -1,5 +1,17 @@
 [
   {
+    "category": "OTHER",
+    "badge": "Inne Ligi",
+    "badgeColor": "bg-emerald-600",
+    "time": "05.12 • 22:02",
+    "source": "Na podstawie: Weszło",
+    "img": "https://static.weszlo.com/cdn-cgi/image/quality=85,f=auto/2025/08/bialystok-jagiellonia-afimico-pululu.jpg",
+    "imgCredit": "Redakcja Weszło",
+    "title": "LICYTUJ FORTUNĘ #3. Paczul kontra Bracia Malczyńscy. Wielka gra o duże pieniądze",
+    "summary": "Czas na trzeci odcinek LICYTUJ FORTUNĘ! Mistrzami w tym odcinku są ‪Bracia Malczyńscy – ambasadorzy ‪Fortuny!.",
+    "content": "<p>Czas na trzeci odcinek LICYTUJ FORTUNĘ!</p><p>Mistrzami w tym odcinku są ‪Bracia Malczyńscy – ambasadorzy ‪Fortuny!</p><p>Czy uda im się obronić sporą zdobycz z drugiego odcinka, jaką wypracowali Mateusz Rokuszewski i Adam Targowski?</p><p>O wielką kasę zagrają: Adrian Olek, Michał Skiba, Patryk Idasiak, Kacper Korpak, Piotr Domagała, Marcin Długosz, Marcin Malczyński, Dawid Malczyński.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Weszło. <a href='https://weszlo.com/licytuj-fortune-3-paczul-vs-bracia-malczynscy-wielka-gra-o-duze-pieniadze' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
     "category": "BL",
     "badge": "Bundesliga",
     "badgeColor": "bg-amber-600",
