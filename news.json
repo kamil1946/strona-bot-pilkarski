@@ -1,5 +1,41 @@
 [
   {
+    "category": "SA",
+    "badge": "Serie A",
+    "badgeColor": "bg-sky-600",
+    "time": "05.12 • 20:58",
+    "source": "Na podstawie: Football Italia",
+    "img": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Pio-Esposito-goal.jpg",
+    "imgCredit": "Redakcja Football Italia",
+    "title": "",
+    "summary": "FROSINONE, WŁOCHY – 5 GRUDNIA: Francesco Pio Esposito z FC Internazionale strzela gola na 4:4 podczas meczu Serie A pomiędzy Frosinone Calcio a FC Internazionale na Stadi.",
+    "content": "<p>FROSINONE, WŁOCHY – 5 GRUDNIA: Francesco Pio Esposito z FC Internazionale strzela gola na 4:4 podczas meczu Serie A pomiędzy Frosinone Calcio a FC Internazionale na Stadio Benito Stirpe 5 grudnia 2026 roku we Frosinone we Włoszech.</p><p>(Obejrzyj) Co ciekawe, był to już trzeci remis 4:4 w Serie A w tym sezonie, a we wszystkich z nich brał udział albo Frosinone, albo Inter.</p><p>Działo się tak dlatego, że pierwszy mecz to Frosinone – Atalanta 4:4 rozegrany 25 października, następnie giganci zaprz Ta meczu zapisze się w kartach historii, ponieważ po raz pierwszy Inter stracił cztery gole do przerwy w meczu z beniaminkiem Serie A.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Football Italia. <a href='https://football-italia.net/highlight-frosinone-4-4-inter-serie-a-thriller/' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "SA",
+    "badge": "Serie A",
+    "badgeColor": "bg-sky-600",
+    "time": "05.12 • 20:57",
+    "source": "Na podstawie: Football Italia",
+    "img": "https://icdn.football-italia.net/wp-content/uploads/2026/08/fc-internazionale-v-ac-monza-ser-1.jpg",
+    "imgCredit": "Redakcja Football Italia",
+    "title": "Esposito: „Liczy się reakcja, Alvini na nią zasługuje”",
+    "summary": "MEDIOLAN, WŁOCHY – 8 LISTOPADA: Marcus Thuram z FC Internazionale Milano świętuje zdobycie drugiej bramki dla swojej drużyny z kolegą z zespołu Francesco Pio Esposito pod.",
+    "content": "<p>MEDIOLAN, WŁOCHY – 8 LISTOPADA: Marcus Thuram z FC Internazionale Milano świętuje zdobycie drugiej bramki dla swojej drużyny z kolegą z zespołu Francesco Pio Esposito podczas meczu Serie A pomiędzy FC Internazionale a Como 1907 na stadionie Giuseppe Meazza 8 listopada 2026 roku w Mediolanie we Włoszech.</p><p>(Pio Esposito mówi, że reakcja Interu i fakt, że nie przegrali, były najważniejszymi aspektami sobotniego wieczornego remisu 4:4 z Frosinone w Serie A, ale przyznaje, że „nie jest dobrze”, iż Nerazzurri stracili cztery gole.</p><p>Esposito został wybrany zawodnikiem meczu po tym, jak wszedł z ławki rezerwowych i zdobył dwa gole, pomagając Nerazzurrim zdobyć punkt w meczu z beniaminkiem na stadionie Benito Stirpe, w którym do przerwy przegrywali 1:4.</p><p>Dzięki świetnemu początkowi Fares Ghedjemis otworzył wynik już w drugiej minucie.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Football Italia. <a href='https://football-italia.net/esposito-the-important-thing-is-the-reaction/' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "EKS",
+    "badge": "Ekstraklasa",
+    "badgeColor": "bg-rose-600",
+    "time": "05.12 • 20:56",
+    "source": "Na podstawie: Weszło",
+    "img": "https://static.weszlo.com/cdn-cgi/image/quality=85,f=auto/2026/10/20260523PF_WM016-scaled.jpg",
+    "imgCredit": "Redakcja Weszło",
+    "title": "Starcie byłych ekstraklasowiczów w Arabii. Pululu wyraźnie lepszy [WIDEO]",
+    "summary": "Chociaż Nik Prelec całkiem nieźle odnalazł się w zespole Adriana Siemieńca, to część kibiców z Białegostoku wciąż tęskni za Afimico Pululu.",
+    "content": "<p>Chociaż Nik Prelec całkiem nieźle odnalazł się w zespole Adriana Siemieńca, to część kibiców z Białegostoku wciąż tęskni za Afimico Pululu.</p><p>Reprezentant Demokratycznej Republiki Konga przeniósł się do Arabii Saudyjskiej, gdzie póki co jakoś specjalnie nie błyszczał.</p><p>Zrobił prawdziwe show w meczu, który zakończył się wysokim zwycięstwem jego zespołu.</p><p>W bramce rywala doskonale również znany z Ekstraklasy 39-latek.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Weszło. <a href='https://weszlo.com/byli-ekstraklasowicze-spotkali-sie-w-arabii-skonczylo-sie-hat-trickiem-wideo' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
     "category": "PL",
     "badge": "Premier League",
     "badgeColor": "bg-purple-600",
