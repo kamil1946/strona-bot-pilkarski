@@ -1,5 +1,65 @@
 [
   {
+    "category": "PL",
+    "badge": "Premier League",
+    "badgeColor": "bg-purple-600",
+    "time": "05.12 • 17:51",
+    "source": "Na podstawie: BBC Sport",
+    "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80",
+    "imgCredit": "Unsplash (CC0)",
+    "title": "Caicedo w pomocy, Welbeck w natarciu – Chelsea Alonso zaczyna grać jak należy",
+    "summary": "Aby odtworzyć ten film, musisz włączyć obsługę JavaScript w swojej przeglądarce. Nie można odtworzyć tego filmu.",
+    "content": "<p>Aby odtworzyć ten film, musisz włączyć obsługę JavaScript w swojej przeglądarce.</p><p>Nie można odtworzyć tego filmu.</p><p>Chelsea zaprezentowała „najbardziej kompletny występ w tym roku”, odnosząc przekonujące zwycięstwo 3:0 nad Liverpoolem na Stamford Bridge – powiedział trener Xabi Alonso.</p><p>Gole rezerwowych – Emmanuela Emeghi i Estevao Williana – dołożyły się do bramki zdobytej przez Moisesa Caicedo po strzale głową w pierwszej połowie, dzięki czemu Chelsea po raz pierwszy od połowy października odniosła dwa zwycięstwa z rzędu w Premier League.</p><p>Alonso powiedział w programie BBC Match of the Day: „[Liczyło się] nie tylko zwycięstwo, [ale] sposób, w jaki je odnieśliśmy.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji BBC Sport. <a href='https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "BL",
+    "badge": "Bundesliga",
+    "badgeColor": "bg-amber-600",
+    "time": "05.12 • 17:50",
+    "source": "Na podstawie: Bulinews",
+    "img": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=1200&q=80",
+    "imgCredit": "Unsplash (CC0)",
+    "title": "Późne gole przeciwko Köln przedłużają serię zwycięstw Augsburga",
+    "summary": "FC Augsburg przedłużył serię zwycięstw do czterech meczów we wszystkich rozgrywkach, zdobywając dwie bramki w ostatnich 15 minutach spotkania z nieobliczalną drużyną Köln.",
+    "content": "<p>FC Augsburg przedłużył serię zwycięstw do czterech meczów we wszystkich rozgrywkach, zdobywając dwie bramki w ostatnich 15 minutach spotkania z nieobliczalną drużyną Köln.</p><p>Po kontrowersyjnym zwycięstwie w Pucharze nad Bochum podopieczni Manuela Bauma wrócili na siódme miejsce w tabeli Bundesligi.</p><p>Goście mieli dwie niezłe okazje do zdobycia gola na początku meczu, ale po raz pierwszy od bezbramkowego remisu u siebie z Schalke w 7.</p><p>kolejce nie zdołali trafić do siatki.</p><p>A do tego sami sobie strzelili dwa gole, które stracili kilka dni po upokarzającym odpadnięciu z pucharu w Kielu.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Bulinews. <a href='https://bulinews.com/late-goals-against-koln-extend-augsburg-winning-run?bn_feed_preview=1796489160.1652690488ae47771a990cd9134fb4bb2c69e841c0b4475633f204889d540aa5' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "BL",
+    "badge": "Bundesliga",
+    "badgeColor": "bg-amber-600",
+    "time": "05.12 • 17:49",
+    "source": "Na podstawie: Bulinews",
+    "img": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=80",
+    "imgCredit": "Unsplash (CC0)",
+    "title": "Potwierdzone składy: Eintracht Frankfurt – Werder Brema",
+    "summary": "Eintracht Frankfurt podejmie Werder Brema na Deutsche Bank Park w sobotnim meczu kolejki Bundesligi.",
+    "content": "<p>Eintracht Frankfurt podejmie Werder Brema na Deutsche Bank Park w sobotnim meczu kolejki Bundesligi.</p><p>Na mniej niż godzinę przed rozpoczęciem meczu obie drużyny potwierdziły swoje składy wyjściowe.</p><p>Eintracht Frankfurt XI: Atubolu – Knauff, Koch, Brassier, Baum – Onyedika, Götze – Chaïbi, Uzun – Ebnoutalib, Burkardt.</p><p>Werder Brema XI: Hein – Schmetgens, Pieper, Friedl, Deman – Reis, Regeer, Chuki – Weiser, Füllkrug, Dinkçi.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Bulinews. <a href='https://bulinews.com/confirmed-lineups-eintracht-frankfurt-werder-bremen-1?bn_feed_preview=1796489100.18d7e26f9ca7e12f32d7a502754352fb6d5bf7596793f453a16427c74f551239' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "SA",
+    "badge": "Serie A",
+    "badgeColor": "bg-sky-600",
+    "time": "05.12 • 17:48",
+    "source": "Na podstawie: Football Italia",
+    "img": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80",
+    "imgCredit": "Unsplash (CC0)",
+    "title": "Jurić: „Doskonały występ Monzy, trudno znaleźć wady w grze Vareli”",
+    "summary": "WŁOCHY – 28 PAŹDZIERNIKA: Ivan Jurić, trener AC Monza, gestykuluje podczas meczu Serie A pomiędzy AC Monza a SSC Napoli na stadionie U-Power Stadium 28 października 2026 .",
+    "content": "<p>WŁOCHY – 28 PAŹDZIERNIKA: Ivan Jurić, trener AC Monza, gestykuluje podczas meczu Serie A pomiędzy AC Monza a SSC Napoli na stadionie U-Power Stadium 28 października 2026 roku we Włoszech.</p><p>( Ivan Jurić jest zachwycony „kompletnym” występem Monzy w zwycięskim meczu 2:0 z Como w Serie A w sobotnie popołudnie i twierdzi, że „trudno znaleźć wady” u najlepszego strzelca Gustavo Vareli, który ma już na koncie 12 goli w pierwszych 13 meczach w najwyższej klasie rozgrywkowej we Włoszech.</p><p>Gole Vareli i Ricarda Mangasa dały Monzie niespodziewane zwycięstwo 2:0 nad Como, które w ciągu tygodnia poniosło dwie porażki – jedną z beniaminkiem, a drugą z reprezentującą Serie B Cremonese w Pucharze Włoch.</p><p>Przebieg niedzielnych meczów Serie A można zobaczyć na blogu na żywo Football Italia.</p><p>Był to szczególnie imponujący wynik Monzy, biorąc pod uwagę jej porażkę 0:4 z Romą w meczu ligowym w miniony weekend.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Football Italia. <a href='https://football-italia.net/juric-complete-monza-performance-varela/' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "PL",
+    "badge": "Premier League",
+    "badgeColor": "bg-purple-600",
+    "time": "05.12 • 17:47",
+    "source": "Na podstawie: Weszło",
+    "img": "https://contentfulproxy.stadion.io/9ec6988xevcz/7jwmBVkkpRqdXkItKvlfB4/154a8e379bf509e709df9dc3de568cc6/Pitch_and_Fans_Edit_1.jpg?fm=webp&fit=fill&f=bottom&w=2000&h=1331",
+    "imgCredit": "newcastleunited.com",
+    "title": "Newcastle United podjęło decyzję ws. kapitana",
+    "summary": "W mediach społecznościowych trwa wysyp żartów o doktorze nauk prawnych Marku Wochu, ale między kolejnymi memami pojawiła się informacja o nowym kontrakcie dla Dana Burna.",
+    "content": "<p>W mediach społecznościowych trwa wysyp żartów o doktorze nauk prawnych Marku Wochu, ale między kolejnymi memami pojawiła się informacja o nowym kontrakcie dla Dana Burna.</p><p>Reprezentant Anglii związał się z Newcastle umową, która będzie obowiązywać do końca przyszłego sezonu.</p><p>Dotychczasowa umowa 34-letniego stopera wygasała wraz z końcem obecnego sezonu, ale Sroki zdecydowały się aktywować opcję jej przedłużenia o kolejne dwanaście miesięcy.</p><p>Reprezentant Anglii, który w 2022 roku po osiemnastu latach wrócił na St.</p><p>James’ Park, rozegrał 202 mecze w barwach Newcastle, w których zdobył jedenaście bramek oraz zanotował dziesięć asyst.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Weszło. <a href='https://weszlo.com/reprezentant-anglii-zostaje-w-premier-league-na-dluzej-newcastle-aktywowalo-klauzule' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
     "category": "BL",
     "badge": "Bundesliga",
     "badgeColor": "bg-amber-600",
@@ -982,30 +1042,6 @@
     "title": "Lewandowski dołączył do Messiego. Mogą jechać na wspólne wakacje",
     "summary": "28 listopada 2026, 20:53 • 3 min czytania\n                                                                        \n                            \n                            4\nCo łączy Leo Messiego i Roberta Lewa",
     "content": "<p>28 listopada 2026, 20:53 • 3 min czytania\n                                                                        \n                            \n                            4\nCo łączy Leo Messiego i Roberta Lewandowskiego?</p><p>Ano to, że dokładnie 28 listopada zakończyli sezon i mogą udać się na wakacje.</p><p>Argentyńczyk urlop formalnie rozpoczął kilkanaście godzin wcześniej, bowiem w nocy polskiego czasu  jego zespół odpadł z Columbus Crew w pierwszej rundzie fazy play-off.</p><p>Teraz w jego ślady poszedł kapitan reprezentacji Polski.</p><p>Inter Miami z Leo Messim w składzie przegrał oba mecze kolejno 0:3 i 0:1.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Weszło. <a href='https://weszlo.com/lewandowski-poszedl-w-slady-messiego-zrobili-to-w-tym-samym-dniu' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
-  },
-  {
-    "category": "PL",
-    "badge": "Premier League",
-    "badgeColor": "bg-purple-600",
-    "time": "28.11 • 20:28",
-    "source": "Na podstawie: Sky Sports",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Marcelo_Bielsa_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "imgCredit": "Wikimedia Commons (CC)",
-    "title": "Pochettino przyznaje, że praca w Man Utd jest trudniejsza, niż się spodziewał",
-    "summary": "Manchester United poniósł drugą z rzędu porażkę 4:0, gdy Brentford rozbił ich na Old Trafford; Mauricio Pochettino przyznaje, że praca jest trudniejsza, niż się spodziewano, mówi, że United musi „odczuwać ból”,",
-    "content": "<p>Manchester United poniósł drugą z rzędu porażkę 4:0, gdy Brentford rozbił ich na Old Trafford; Mauricio Pochettino przyznaje, że praca jest trudniejsza, niż się spodziewano, mówi, że United musi „odczuwać ból”, w związku z utrzymującym się zagrożeniem spadkiem\nObraz:\n                                \n                                    Mauricio Pochettino był świadkiem ciężkiej porażki swojej drużyny Man Utd z Brentford w swoim pierwszym meczu na Old Trafford</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Sky Sports. <a href='https://www.skysports.com/football/news/11095/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
-  },
-  {
-    "category": "PL",
-    "badge": "Premier League",
-    "badgeColor": "bg-purple-600",
-    "time": "28.11 • 20:27",
-    "source": "Na podstawie: BBC Sport",
-    "img": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=80",
-    "imgCredit": "Unsplash (CC0)",
-    "title": "Obrona gotowa do spadku – dla Pochettino nie będzie miesiąca miodowego Man Utd",
-    "summary": "Źródło zdjęcia, Getty Images Tytuł zdjęcia: Manchester United stracił 10 bramek w pierwszych trzech meczach pod wodzą Mauricio Pochettino\nReporter Manchesteru United na Old TraffordOpublikowano43 minuty temuKie",
-    "content": "<p>Źródło zdjęcia, Getty Images Tytuł zdjęcia: Manchester United stracił 10 bramek w pierwszych trzech meczach pod wodzą Mauricio Pochettino\nReporter Manchesteru United na Old TraffordOpublikowano43 minuty temuKiedy rozmawiał z mediami po czterobramkowej porażce Manchesteru United z Liverpoolem, Mauricio Pochettino został zapytany o fatalne wyniki swojej drużyny w defensywie.</p><p>Główny trener United odrzucił to pytanie.</p><p>„Mogę mówić tylko o tym, co się wydarzyło, odkąd tu jestem” – argumentował.</p><p>Siedem dni później liczba straconych bramek wynosi 10 w trzech meczach po upokorzeniu u siebie z Brentford 4:0, a temat został ponownie podniesiony.</p><p>„Cóż, myślę, że dzieje się to poprzez poprawę” – powiedział były menadżer Tottenhamu, Paris St-Germain i Chelsea.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji BBC Sport. <a href='https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
   },
   {
     "category": "BL",
