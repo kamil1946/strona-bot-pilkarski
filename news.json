@@ -1,5 +1,29 @@
 [
   {
+    "category": "BL",
+    "badge": "Bundesliga",
+    "badgeColor": "bg-amber-600",
+    "time": "05.12 • 21:49",
+    "source": "Na podstawie: Bulinews",
+    "img": "https://bulinews.com/i/640/22768.jpg",
+    "imgCredit": "Redakcja Bulinews",
+    "title": "„To po prostu niedopuszczalne!” – Szef Gladbach, Schröder, wścieka się z powodu decyzji VAR po porażce z Leverkusenem",
+    "summary": "Po golu Waelu Mohyi w 4.",
+    "content": "<p>Po golu Waelu Mohyi w 4.</p><p>minucie wydawało się, że Borussia Mönchengladbach jest na dobrej drodze do sprawienia niespodzianki na wyjeździe z Bayerem Leverkusen, dopóki gospodarze nie wyrównali z rzutu karnego w 78.</p><p>Po tym, jak Tobias Stieler wskazał na punkt po zagraniu ręką Jensa Castropa, sędziowie VAR przeanalizowali wcześniejszą sytuację, aby ustalić, czy Loïc Badé z Leverkusen faulował Shuto Machino z Gladbach.</p><p>Ostatecznie starcie nie zostało uznane za faul, rzut karny został utrzymany, a Patrik Schick wyrównał wynik, po czym zdobył jeszcze dwie bramki, zapewniając Leverkusen zwycięstwo 3:1.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Bulinews. <a href='https://bulinews.com/simply-not-acceptable-gladbach-boss-schroder-fumes-over-var-decision-after-leverkusendefeat?bn_feed_preview=1796502960.7e9ee38bf7035bd25df9edf7c8fcb4070c1eef9632e4be5c5122f514ede88134' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "OTHER",
+    "badge": "Inne Ligi",
+    "badgeColor": "bg-emerald-600",
+    "time": "05.12 • 21:48",
+    "source": "Na podstawie: Weszło",
+    "img": "https://static.weszlo.com/cdn-cgi/image/quality=85,f=auto/2026/11/Francisco-Moura.png",
+    "imgCredit": "Redakcja Weszło",
+    "title": "O Santa Clara! Polacy, co wy żeście narobili!?",
+    "summary": "Mistrzostwa kraju nie wygrywa się jedynie w starciach z bezpośrednimi rywalami do tytułu.",
+    "content": "<p>Mistrzostwa kraju nie wygrywa się jedynie w starciach z bezpośrednimi rywalami do tytułu.</p><p>Prawdziwi zwycięzcy muszą punktować także w trudnych warunkach, podczas starć na dalekich wyjazdach.</p><p>FC Porto z naszym polskim trio wygrało ostatnio ważne starcie ze Sportingiem.</p><p>Tuż po tym wielkim spotkaniu musiało zmierzyć się na Azorach z Santa Clarą.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Weszło. <a href='https://weszlo.com/pierwszy-raz-w-sezonie-polacy-z-porto-zawiedli-na-azorach' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
     "category": "SA",
     "badge": "Serie A",
     "badgeColor": "bg-sky-600",
@@ -1270,18 +1294,6 @@
     "title": "Demirovic wzywa Stuttgart, aby pokazał charakter po remisie we Frankfurcie",
     "summary": "W sobotni wieczór Stuttgart był na dobrej drodze do zdobycia trzech punktów w meczu przeciwko Eintrachtowi Frankfurt po dwóch golach Grischy Prömela i Luca Jaqueza. Jednak Ansgar Knauff i Younes Ebnoutailib odp",
     "content": "<p>W sobotni wieczór Stuttgart był na dobrej drodze do zdobycia trzech punktów w meczu przeciwko Eintrachtowi Frankfurt po dwóch golach Grischy Prömela i Luca Jaqueza.</p><p>Jednak Ansgar Knauff i Younes Ebnoutailib odpowiedzieli za gości, pozostawiając zespół Sebastiana Hoenessa sfrustrowany zaledwie jednym punktem.</p><p>W rozmowie ze Sky po meczu napastnik Ermedin Demirovic przyznał, że Stuttgartowi nadal brakuje przekonania i pewności siebie, a Die Schwaben jeszcze w tym sezonie nie wskoczył na właściwy bieg.</p><p>\"Trudno, trudno powiedzieć w takich okresach jak ten.</p><p>Myślę, że może trochę brakuje przekonania i tej łatwości, w której można przeforsować wszystko\" - wyjaśnił napastnik.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Bulinews. <a href='https://bulinews.com/demirovic-calls-stuttgart-show-character-after-frankfurt-draw' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
-  },
-  {
-    "category": "BL",
-    "badge": "Bundesliga",
-    "badgeColor": "bg-amber-600",
-    "time": "28.11 • 20:26",
-    "source": "Na podstawie: Bulinews",
-    "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80",
-    "imgCredit": "Unsplash (CC0)",
-    "title": "„Zrobiłem ogromny postęp” – Ansgar Knauff wspomina remis w Stuttgarcie",
-    "summary": "Eintracht Frankfurt dwukrotnie odrabiał straty i w sobotę zremisował 2:2 ze Stuttgartem, a gole Ansgara Knauffa i Younesa Ebnoutailiba zniweczyły wysiłki Grischy Prömela i Luca Jaqueza. W rozmowie ze Sky po sta",
-    "content": "<p>Eintracht Frankfurt dwukrotnie odrabiał straty i w sobotę zremisował 2:2 ze Stuttgartem, a gole Ansgara Knauffa i Younesa Ebnoutailiba zniweczyły wysiłki Grischy Prömela i Luca Jaqueza.</p><p>W rozmowie ze Sky po starciu zawodnik meczu Knauff był zadowolony ze swojego indywidualnego wkładu i ogólnego występu zespołu, przyznał jednak, że wynik pozostawił go z mieszanymi uczuciami.</p><p>„Myślę, że w ciągu ostatnich kilku tygodni zrobiłem ogromny postęp” – powiedział Knauff Sky.</p><p>„Już w zeszłym tygodniu grałem dobrze przeciwko Hoffenheim i myślę, że dzisiaj mogłem to ponownie potwierdzić solidnym występem.</p><p>„Myślę, że ogólnie rozegraliśmy bardzo dobry mecz, tworząc dobre okazje do kontrataków” – wyjaśnił.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Bulinews. <a href='https://bulinews.com/made-huge-strides-forward-ansgar-knauff-reflects-stuttgart-draw' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
   },
   {
     "category": "SA",
