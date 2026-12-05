@@ -1,5 +1,29 @@
 [
   {
+    "category": "SA",
+    "badge": "Serie A",
+    "badgeColor": "bg-sky-600",
+    "time": "05.12 • 21:26",
+    "source": "Na podstawie: Football Italia",
+    "img": "https://icdn.football-italia.net/wp-content/uploads/2026/11/Alvini-point.jpg",
+    "imgCredit": "Redakcja Football Italia",
+    "title": "Alvini: „Frosinone straciło zasłużone zwycięstwo, ale nie wystawiłbym dodatkowych obrońców przeciwko Interowi”",
+    "summary": "(Trener Frosinone, Massimiliano Alvini, uważa, że jego zawodnicy „zaprz Canarini nadal są jedną z najbardziej widowiskowych drużyn w Serie A w tym sezonie, co jest tym ba.",
+    "content": "<p>(Trener Frosinone, Massimiliano Alvini, uważa, że jego zawodnicy „zaprz Canarini nadal są jedną z najbardziej widowiskowych drużyn w Serie A w tym sezonie, co jest tym bardziej godne uwagi, jeśli weźmiemy pod uwagę, że w zeszłym sezonie grali w Serie B i awansowali z drugiego miejsca za Venezią.</p><p>Wydawało się, że mają mecz w kieszeni, gdy do przerwy prowadzili 4:1, ale w końcówce się posypali i spotkanie zakończyło się remisem 4:4.</p><p>„Rozczarowanie graczy jest największą rzeczą, która pozostaje, ponieważ przez 75–80 minut graliśmy na tak wysokim poziomie” – powiedział Alvini w rozmowie z DAZN Italia.</p><p>„Potem cofnęliśmy się zbyt głęboko, a Inter ma w swoim DNA tendencję do odrabiania strat.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Football Italia. <a href='https://football-italia.net/alvini-frosinone-threw-deserved-victory-inter/' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
+    "category": "OTHER",
+    "badge": "Inne Ligi",
+    "badgeColor": "bg-emerald-600",
+    "time": "05.12 • 21:25",
+    "source": "Na podstawie: Weszło",
+    "img": "https://static.weszlo.com/cdn-cgi/image/quality=85,f=auto/2026/08/imago_sp_0825_1081973818-scaled.jpg",
+    "imgCredit": "Redakcja Weszło",
+    "title": "To nie żart. Bartosz Slisz wybrany piłkarzem roku!",
+    "summary": "Bartosz Slisz przy wystrzale formy Wiktora Nowaka oraz Bartosza Mazurka może mieć w kolejnych latach poważne problemy, żeby odegrać jakąkolwiek istotną rolę w reprezentac.",
+    "content": "<p>Bartosz Slisz przy wystrzale formy Wiktora Nowaka oraz Bartosza Mazurka może mieć w kolejnych latach poważne problemy, żeby odegrać jakąkolwiek istotną rolę w reprezentacji.</p><p>Zresztą dobrze o tym świadczy fakt, że na listopadowe zgrupowanie nawet nie został powołany.</p><p>Najwyraźniej w Danii jest ceniony o wiele bardziej.</p><p>Właśnie zgarnął prestiżową nagrodę indywidualną.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Weszło. <a href='https://weszlo.com/duze-zaskoczenie-reprezentant-polski-zgarnal-nagrode-indywidualna' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
+  },
+  {
     "category": "BL",
     "badge": "Bundesliga",
     "badgeColor": "bg-amber-600",
@@ -1366,18 +1390,6 @@
     "title": "Bułgarzy otoczyli francuską ambasadę. „Mordercy! Nie zapomnimy!”",
     "summary": "28 listopada 2026, 19:46 • 3 min czytania\n                                                                        \n                            \n                            3\nBułgaria kipi z wściekłości po ataku",
     "content": "<p>28 listopada 2026, 19:46 • 3 min czytania\n                                                                        \n                            \n                            3\nBułgaria kipi z wściekłości po ataku kiboli Olympique’u Marsylia na fanów Lewskiego Sofia.</p><p>Przed ambasadą Francji w Sofii urządzono spontaniczny protest pod hasłem „Sprawiedliwość dla Lewskiego”.</p><p>Demonstrujący wznosili także antyimigranckie hasła.</p><p>Przypomnijmy, że do skandalicznych wydarzeń doszło w trakcie czwartkowego starcia OM z Lewskim w Lidze Europy.</p><p>Krótko przed pierwszym gwizdkiem arbitra pokaźna grupa kiboli gospodarzy, wyposażona w pałki, kastety czy noże, opuściła swoje sektory i napadła na przyjezdnych, nie oszczędzając osób przebywających w sektorze VIP, w tym kobiet czy seniorów.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Weszło. <a href='https://weszlo.com/bulgaria-wsciekla-po-skandalu-w-marsylii-protest-przed-ambasada-francji' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
-  },
-  {
-    "category": "SA",
-    "badge": "Serie A",
-    "badgeColor": "bg-sky-600",
-    "time": "28.11 • 18:21",
-    "source": "Na podstawie: Football Italia",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/Chelsea_6_Qarabag_0_%2837062680331%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "imgCredit": "Wikimedia Commons (CC)",
-    "title": "Vanoli: ‘I am the right man in the right place’ to rescue Fiorentina",
-    "summary": "FLORENCE, ITALY - NOVEMBER 8: Head coach Fabio Grosso manager of ACF Fiorentina looks on during the Serie A match between ACF Fiorentina and Juventus at Stadio Artemio Franchi on November 8, 2026 in Florence, I",
-    "content": "<p>FLORENCE, ITALY - NOVEMBER 8: Head coach Fabio Grosso manager of ACF Fiorentina looks on during the Serie A match between ACF Fiorentina and Juventus at Stadio Artemio Franchi on November 8, 2026 in Florence, Italy.</p><p>(Photo by Gabriele Maltinti/Getty Images)              \r\n                Paolo Vanoli believes he is ‘the right man in the right place’ to rescue Fiorentina all over again, as they prepare for a relegation battle with Udinese.</p><p>These are two big clubs who are regulars in the top flight, yet it is a relegation tussle because Udinese are rock bottom on six points, and the Viola not too far above them on nine.</p><p>MONZA, ITALY – NOVEMBER 23: Paolo Vanoli, Manager of ACF Fiorentina, looks on before the Serie A match between AC Monza and ACF Fiorentina at U-Power Stadium on November 23, 2026 in Monza, Italy.</p><p>(Photo by Marco Luzzani/Getty Images)“The lads need to play in a courageous way, aware of their position in the table, and of the errors that have been made in important games,” said Vanoli in his press conference.</p><p class='pt-3 border-t border-gray-100 dark:border-border text-xs text-gray-400'>Podsumowanie faktów opracowane na podstawie publikacji Football Italia. <a href='https://football-italia.net/vanoli-i-believe-i-am-the-right-man-fiorentina/' target='_blank' rel='noopener' class='text-purple-500 font-bold underline ml-1'>Przeczytaj oryginalny artykuł →</a></p>"
   },
   {
     "category": "LL",
